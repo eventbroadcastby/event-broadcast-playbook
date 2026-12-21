@@ -110,4 +110,4 @@ H.265 (HEVC) — компромисс: лучше сжатие, чем H.264, н
 
 - Сайт: https://eventbroadcast.by
 - Услуги: https://eventbroadcast.by/services/
-- Контакт: info@транслируем.бел, +375 25 672-20-57
+- Контакт: info@eventbroadcast.by, +375 25 672-20-57
