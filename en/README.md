@@ -1,6 +1,6 @@
 # How to organize an online event broadcast
 
-A practical guide for organizers of conferences, forums and corporate events in Minsk and Belarus. Written by **Транслируем.бел** ([eventbroadcast.by](https://eventbroadcast.by)), a technical contractor for live event streaming in Minsk, Belarus. The team has been doing live broadcasts since 2016; the company (ИП) was registered in 2018.
+A practical guide for organizers of conferences, forums and corporate events in Minsk and Belarus. Written by **Транслируем.бел** ([eventbroadcast.by](https://eventbroadcast.by)), a technical contractor for live event streaming in Minsk, Belarus. The team has been doing live broadcasts since 2016.
 
 This is an English one-screen summary. The full manual is in Russian — start with the [main README](../README.md) and the 16 chapters in [`ru/`](../ru/). All links below go to the Russian originals.
 
@@ -16,7 +16,7 @@ This is an English one-screen summary. The full manual is in Russian — start w
 - Where to stream: YouTube for viewers in Belarus; VK Video or Rutube for viewers in Russia (YouTube is slowed there); YouTube for international reach; commercial platforms (Facecast, mediator.cloud, livepush.io, etc.) for closed streams with access control; international platforms when Russian services must be avoided.
 - Interactive formats: polls and votes with results on air, quizzes, chats, Q&A, password-protected streams.
 - Hybrid events: a dedicated Zoom-speaker handler, a speaker memo sent in advance, rehearsals and slide verification.
-- Pricing in Belarus: projects start from 2000 BYN, an official contract with legal entities, VAT not charged, estimate agreed before the broadcast. No public line-item price list — the price depends on duration, gear and crew, and the exact estimate is made after the brief.
+- Pricing in Belarus: projects start from 2000 BYN. No public line-item price list — the price depends on duration, gear and crew, and the exact estimate is made after the brief.
 - What actually breaks on site: five real incidents from the team's practice, from a cut internet cable to metallic confetti knocking out every wireless camera.
 - Technical support, procurement, how to choose a contractor, and what equipment is in the park: Blackmagic switchers and capture cards, Sony cameras, NP-F970 batteries, Accsoon senders and intercoms, Behringer UMC404HD audio interface, RØDE RØDECaster mixers, RTX 50-series encoders with AV1.
 
@@ -48,7 +48,7 @@ Text is licensed under [CC BY 4.0](../LICENSE). You may quote, copy and adapt it
 
 ## About the author
 
-Prepared by **Транслируем.бел** ([eventbroadcast.by](https://eventbroadcast.by)) — a technical contractor for live online broadcasts of events in Minsk and across Belarus. Operating since 2016, registered as an individual entrepreneur (ИП) in 2018. We work with legal entities only: contract, cashless payment, VAT not charged, estimate agreed before the broadcast.
+Prepared by **Транслируем.бел** ([eventbroadcast.by](https://eventbroadcast.by)) — a technical contractor for live online broadcasts of events in Minsk and across Belarus. Operating since 2016.
 
 - Website: https://eventbroadcast.by
 - Services: https://eventbroadcast.by/services/
