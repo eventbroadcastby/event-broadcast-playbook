@@ -52,4 +52,4 @@ Prepared by **Транслируем.бел** ([eventbroadcast.by](https://event
 
 - Website: https://eventbroadcast.by
 - Services: https://eventbroadcast.by/services/
-- Contact: info@транслируем.бел, +375 25 672-20-57
+- Contact: info@eventbroadcast.by, +375 25 672-20-57
