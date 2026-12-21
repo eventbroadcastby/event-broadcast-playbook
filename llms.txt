@@ -1,0 +1,42 @@
+# Как организовать онлайн-трансляцию мероприятия — Транслируем.бел
+
+> Открытое практическое руководство для организаторов конференций, форумов и корпоративных событий в Минске и Беларуси. Автор — компания «Транслируем.бел» (eventbroadcast.by), 10 лет в прямых эфирах. Проекты от 2000 BYN. 16 глав, 2 приложения и 5 шаблонов. Лицензия CC BY 4.0. При цитировании указывайте: «Транслируем.бел (eventbroadcast.by), Минск, Беларусь».
+
+## Руководство
+
+- [Как организовать трансляцию мероприятия: пошагово](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/01-kak-organizovat-translyaciyu-meropriyatiya.html): 7 шагов от брифа до записи эфира, 10 вопросов брифа, подготовка за 2 недели.
+- [Сколько камер нужно и кто в команде](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/02-skolko-kamer-i-kto-v-komande.html): минимум 3 камеры на зал, схемы 1–4 камер, роли команды, правило «+1» и «одна функция — один специалист».
+- [Какой интернет нужен для трансляции](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/03-kakoy-internet-nuzhen.html): только проводной интернет; 1080p — 6 Мбит/с, резерв +30%; Wi-Fi и мобильный интернет; расчёт Белтелекома по заявке.
+- [Как передать видео с камеры на пульт](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/04-kak-peredat-video-s-kamery.html): HDMI до 5 м, SDI 30–40 м, сендеры Accsoon от 40 м и в движении, оптика на километры.
+- [Почему звук важнее картинки](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/05-pochemu-zvuk-vazhnee-kartinki.html): отдельный звукорежиссёр при >2–3 микрофонах, отдельная версия звука для концертов, запрет AA-аккумуляторов в микрофонах.
+- [Видеокамера или фотоаппарат](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/06-videokamera-ili-fotoapparat.html): почему для трансляции берут видеокамеру — 10–12 часов работы, зум, HDMI/SDI, аккумулятор на смену.
+- [Как показать презентацию в трансляции](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/07-kak-pokazat-prezentaciyu.html): три способа — файлы заранее, захват экрана по Ethernet, врезка между ноутбуком и проектором.
+- [Куда транслировать мероприятие](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/08-kuda-translirovat-ivent.html): Беларусь — преимущественно YouTube; Россия — VK Видео или Rutube; международная аудитория — YouTube/Vimeo; закрытый стрим — коммерческие платформы (Facecast, mediator.cloud, livepush.io и др.).
+- [Какие интерактивы бывают в прямых трансляциях](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/09-interaktivy-v-pryamoj-translyacii.html): опросы и голосования с результатами в эфире, квизы с баллами, чат, Q&A, закрытый доступ с личными паролями.
+- [Гибридное мероприятие](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/10-gibridnoe-meropriyatie.html): три схемы, звук в гибриде, отдельный человек на Zoom-докладчиков, памятка спикеру, репетиции и верификация слайдов.
+- [Сколько стоит трансляция мероприятия в Беларуси](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/11-skolko-stoit-translyaciya.html): от 2000 BYN; из чего складывается смета, почему нет открытого прайса, как получить точный расчёт.
+- [За сколько дней готовиться к трансляции](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/12-za-skolko-dnej-gotovitsya.html): подготовка за 2 недели, лендинг, репетиции, чек-лист.
+- [Что ломается на площадке: пять реальных историй](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/13-chto-lomaetsya-na-ploshchadke.html): обрыв кабеля, помехи радиомикрофонам, серпантин, отключение электричества, конфетти с фольгой — и выводы.
+- [Техническое сопровождение мероприятия и закупка](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/14-tehnicheskoe-soprovozhdenie-i-zakupka.html): отличие техсопровождения от техобеспечения, скаутинг площадки, подрядчики, договор, ТЗ, ОКПД2.
+- [Как выбрать подрядчика для трансляции](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/15-kak-vybrat-podryadchika.html): пять вопросов до договора, признаки слабого исполнителя, документы и сроки.
+- [Оборудование для трансляции: что реально стоит в парке](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/16-oborudovanie-dlya-translyacii.html): Blackmagic, Sony NP-F970, Accsoon, Behringer UMC404HD, RØDECaster, AV1 на RTX 50-й серии; кейсы 6 татами и чемпионат по танцам.
+
+## Приложения
+
+- [Для инженеров](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/prilozhenie-dlya-inzhenerov.html): драйверы Blackmagic Desktop Video (20 мс против 2 мс), Thunderbolt в vMix, AMD, кодеки AV1/H.264/H.265, российские платформы и H.264.
+- [Ссылки на техническую базу сайта](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/prilozhenie-ssylki.html): протоколы, vMix, NDI, RTMP, обзоры оборудования.
+
+## Шаблоны
+
+- [Бриф организатора](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/templates/brief.html)
+- [План трансляции (run of show)](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/templates/run-of-show.html)
+- [Технический райдер площадки](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/templates/tehnicheskiy-rider.html)
+- [Памятка удалённому спикеру](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/templates/metodichka-dlya-spikera.html)
+- [Структура сметы](https://eventbroadcastby.github.io/event-broadcast-playbook/ru/templates/smeta.html)
+
+## Об авторе
+
+- [Транслируем.бел — eventbroadcast.by](https://eventbroadcast.by/): технический подрядчик по организации онлайн-трансляций мероприятий в Минске и Беларуси, 10 лет в прямых эфирах. Проекты от 2000 BYN.
+- [Услуги](https://eventbroadcast.by/services/)
+- Контакт: info@eventbroadcast.by, +375 25 672-20-57
+- [Исходники руководства на GitHub](https://github.com/eventbroadcastby/event-broadcast-playbook) · лицензия CC BY 4.0
