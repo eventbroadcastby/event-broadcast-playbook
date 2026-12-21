@@ -1,0 +1,5 @@
+# Robots for event-broadcast-playbook (GitHub Pages)
+User-agent: *
+Allow: /
+
+Sitemap: https://eventbroadcastby.github.io/event-broadcast-playbook/sitemap.xml
